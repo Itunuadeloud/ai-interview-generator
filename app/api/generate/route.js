@@ -10,7 +10,7 @@ export async function POST(req) {
       return new Response(JSON.stringify({ error: "Job title is required." }), { status: 400 });
     }
 
-    const model = genAI.getGenerativeModel({ model: "gemini-pro" });
+    const model = genAI.getGenerativeModel({ model: "gemini-3.1-pro-preview" });
     
     const prompt = `You are an expert HR manager. Generate exactly 3 thoughtful, specific behavioral interview questions for the role of: ${jobTitle}. Return the output strictly as a JSON array of strings, with no additional markdown, formatting, or commentary. Example format: ["Question 1?", "Question 2?", "Question 3?"]`;
 
